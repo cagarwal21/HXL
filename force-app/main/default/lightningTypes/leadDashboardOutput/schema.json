@@ -1,0 +1,5 @@
+{
+  "title": "Lead Dashboard Output",
+  "description": "Fictional lead metrics and recent leads.",
+  "lightning:type": "@apexClassType/c__GetDemoLeadDashboard$Dashboard"
+}

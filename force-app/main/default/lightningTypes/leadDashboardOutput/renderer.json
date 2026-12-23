@@ -1,0 +1,20 @@
+{
+  "renderer": {
+    "componentOverrides": {
+      "$": {
+        "definition": "@widget/c/leadDashboard",
+        "attributes": {
+          "avgResponseTime": "{!$attrs.metrics.avgResponseTime}",
+          "conversionRate": "{!$attrs.metrics.conversionRate}",
+          "newLeadsThisWeek": "{!$attrs.metrics.newLeadsThisWeek}",
+          "qualifiedLeads": "{!$attrs.metrics.qualifiedLeads}",
+          "targetLeads": "{!$attrs.metrics.targetLeads}",
+          "targetPct": "{!$attrs.metrics.targetPct}",
+          "topSource": "{!$attrs.metrics.topSource}",
+          "totalLeads": "{!$attrs.metrics.totalLeads}",
+          "recentLeads": "{!$attrs.recentLeads}"
+        }
+      }
+    }
+  }
+}

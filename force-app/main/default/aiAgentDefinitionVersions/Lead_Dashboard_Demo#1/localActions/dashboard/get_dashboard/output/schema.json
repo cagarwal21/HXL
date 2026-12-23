@@ -1,0 +1,14 @@
+{
+  "unevaluatedProperties" : false,
+  "properties" : {
+    "dashboard" : {
+      "title" : "Dashboard",
+      "description" : "The lead generation dashboard data.",
+      "lightning:type" : "c__leadDashboardOutput",
+      "lightning:isPII" : false,
+      "copilotAction:isDisplayable" : true,
+      "copilotAction:isUsedByPlanner" : true
+    }
+  },
+  "lightning:type" : "lightning__objectType"
+}

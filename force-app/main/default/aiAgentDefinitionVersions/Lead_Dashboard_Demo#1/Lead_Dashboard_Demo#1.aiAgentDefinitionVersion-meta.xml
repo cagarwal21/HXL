@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<AiAgentDefinitionVersion xmlns="http://soap.sforce.com/2006/04/metadata">
+    <articleAnswersGPTEnabled>false</articleAnswersGPTEnabled>
+    <billingMode>ActionBased</billingMode>
+    <citationsEnabled>false</citationsEnabled>
+    <conversationVariables>
+        <dataType>Text</dataType>
+        <description>The agent instructions</description>
+        <developerName>AgentScriptInternal_agent_instructions</developerName>
+        <includeInPrompt>false</includeInPrompt>
+        <label>Agent Instructions</label>
+        <visibility>Internal</visibility>
+    </conversationVariables>
+    <conversationVariables>
+        <dataType>Text</dataType>
+        <description>The next topic to be visited</description>
+        <developerName>AgentScriptInternal_next_topic</developerName>
+        <includeInPrompt>false</includeInPrompt>
+        <label>Next Topic</label>
+        <visibility>Internal</visibility>
+    </conversationVariables>
+    <copilotPrimaryLanguage>en_US</copilotPrimaryLanguage>
+    <genAiPlannerName>Lead_Dashboard_Demo_v1</genAiPlannerName>
+    <isScriptCompatibleAgent>true</isScriptCompatibleAgent>
+    <knowledgeActionEnabled>false</knowledgeActionEnabled>
+    <knowledgeFallbackEnabled>false</knowledgeFallbackEnabled>
+    <planner>
+        <fullName>Lead_Dashboard_Demo_v1</fullName>
+        <agentGraphRef>20Zji0000003riv</agentGraphRef>
+        <description>Shows a sample lead generation dashboard in Lightning Experience.</description>
+        <localTopicLinks>
+            <genAiPluginName>dashboard</genAiPluginName>
+        </localTopicLinks>
+        <localTopics>
+            <canEscalate>false</canEscalate>
+            <description>Shows fictional lead generation metrics and recent leads.</description>
+            <genAiPluginInstructions>
+                <description>Help employees view the fictional lead generation dashboard.</description>
+                <developerName>instruction0_179ji000000HfGT</developerName>
+                <language>en_US</language>
+                <masterLabel>instruction0_179ji000000HfGT</masterLabel>
+                <sortOrder>1</sortOrder>
+            </genAiPluginInstructions>
+            <language>en_US</language>
+            <localActionLinks>
+                <functionName>get_dashboard</functionName>
+            </localActionLinks>
+            <localActions>
+                <description>Returns fictional metrics and recent leads for the dashboard.</description>
+                <invocationTarget>GetDemoLeadDashboard</invocationTarget>
+                <invocationTargetType>apex</invocationTargetType>
+                <isConfirmationRequired>false</isConfirmationRequired>
+                <isIncludeInProgressIndicator>false</isIncludeInProgressIndicator>
+                <localDeveloperName>get_dashboard</localDeveloperName>
+                <masterLabel>Get Demo Lead Dashboard</masterLabel>
+            </localActions>
+            <localDeveloperName>dashboard</localDeveloperName>
+            <masterLabel>Lead Dashboard</masterLabel>
+            <pluginType>Topic</pluginType>
+        </localTopics>
+        <masterLabel>Lead Dashboard Demo</masterLabel>
+        <plannerType>Atlas__ConcurrentMultiAgentOrchestration</plannerType>
+    </planner>
+    <smallTalkEnabled>false</smallTalkEnabled>
+    <staticPromptsEnabled>false</staticPromptsEnabled>
+    <status>Inactive</status>
+    <stopRecPrompts>false</stopRecPrompts>
+    <surfacesEnabled>false</surfacesEnabled>
+    <toneType>Casual</toneType>
+    <version>1</version>
+    <welcomeMessage>Ask me to show the lead generation dashboard.</welcomeMessage>
+</AiAgentDefinitionVersion>

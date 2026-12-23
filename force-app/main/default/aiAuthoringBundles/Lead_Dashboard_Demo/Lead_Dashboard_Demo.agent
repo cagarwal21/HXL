@@ -1,0 +1,41 @@
+system:
+    instructions: "Help employees view the fictional lead generation dashboard."
+    messages:
+        welcome: "Ask me to show the lead generation dashboard."
+        error: "I couldn't load the demo dashboard."
+
+config:
+    developer_name: "Lead_Dashboard_Demo"
+    agent_label: "Lead Dashboard Demo"
+    agent_type: "AgentforceEmployeeAgent"
+    description: "Shows a sample lead generation dashboard in Lightning Experience."
+
+language:
+    default_locale: "en_US"
+
+start_agent dashboard:
+    label: "Lead Dashboard"
+    description: "Shows fictional lead generation metrics and recent leads."
+    actions:
+        get_dashboard:
+            target: "apex://GetDemoLeadDashboard"
+            label: "Get Demo Lead Dashboard"
+            description: "Returns fictional metrics and recent leads for the dashboard."
+            inputs:
+                includeRecentLeads: boolean
+                    description: "Include the recent leads table."
+                    is_required: True
+            outputs:
+                dashboard: object
+                    description: "The lead generation dashboard data."
+                    complex_data_type_name: "c__leadDashboardOutput"
+                    is_displayable: True
+                    filter_from_agent: False
+    reasoning:
+        instructions: |
+            For dashboard or demo lead metric requests, call get_dashboard and show the dashboard with a brief caption identifying the data as fictional.
+            Keep the structured output in the dashboard. If the action fails, say that you couldn't load the demo dashboard.
+            For unrelated requests, offer to show the demo dashboard.
+        actions:
+            get_dashboard: @actions.get_dashboard
+                with includeRecentLeads = True

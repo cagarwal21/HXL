@@ -1,0 +1,50 @@
+{
+  "title": "Lead Generation Dashboard",
+  "type": "object",
+  "properties": {
+    "attributes": {
+      "lightning:type": "lightning__objectType",
+      "properties": {
+        "recentLeads": {
+          "lightning:type": "lightning__listType",
+          "items": {
+            "lightning:type": "@apexClassType/c__GetDemoLeadDashboard$LeadRow"
+          },
+          "title": "Recent Leads"
+        },
+        "avgResponseTime": {
+          "title": "Avg Response Time",
+          "lightning:type": "lightning__textType"
+        },
+        "conversionRate": {
+          "title": "Conversion Rate",
+          "lightning:type": "lightning__numberType"
+        },
+        "newLeadsThisWeek": {
+          "title": "New Leads This Week",
+          "lightning:type": "lightning__numberType"
+        },
+        "qualifiedLeads": {
+          "title": "Qualified Leads",
+          "lightning:type": "lightning__numberType"
+        },
+        "targetLeads": {
+          "title": "Target Leads",
+          "lightning:type": "lightning__numberType"
+        },
+        "targetPct": {
+          "title": "Target Pct",
+          "lightning:type": "lightning__numberType"
+        },
+        "topSource": {
+          "title": "Top Source",
+          "lightning:type": "lightning__textType"
+        },
+        "totalLeads": {
+          "title": "Total Leads",
+          "lightning:type": "lightning__numberType"
+        }
+      }
+    }
+  }
+}

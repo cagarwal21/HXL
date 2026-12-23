@@ -1,0 +1,14 @@
+{
+  "required" : [ "includeRecentLeads" ],
+  "unevaluatedProperties" : false,
+  "properties" : {
+    "includeRecentLeads" : {
+      "title" : "Include Recent Leads",
+      "description" : "Include the recent leads table.",
+      "lightning:type" : "lightning__booleanType",
+      "lightning:isPII" : false,
+      "copilotAction:isUserInput" : false
+    }
+  },
+  "lightning:type" : "lightning__objectType"
+}

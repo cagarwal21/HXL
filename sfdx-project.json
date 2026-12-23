@@ -1,0 +1,6 @@
+{
+  "packageDirectories": [{ "path": "force-app", "default": true }],
+  "name": "lead-dashboard-demo",
+  "namespace": "",
+  "sourceApiVersion": "68.0"
+}
