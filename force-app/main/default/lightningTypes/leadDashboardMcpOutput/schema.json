@@ -1,0 +1,16 @@
+{
+  "title": "Lead Dashboard MCP Output",
+  "description": "Output fields returned by Get Demo Lead Dashboard.",
+  "type": "object",
+  "lightning:type": "lightning__objectType",
+  "lightning:tags": [
+    "mcp"
+  ],
+  "unevaluatedProperties": false,
+  "properties": {
+    "dashboard": {
+      "title": "dashboard",
+      "lightning:type": "@apexClassType/c__GetDemoLeadDashboard$Dashboard"
+    }
+  }
+}

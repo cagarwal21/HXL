@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<McpServerDefinition xmlns="http://soap.sforce.com/2006/04/metadata">
+    <masterLabel>Lead Dashboard Demo</masterLabel>
+    <description>Returns fictional lead generation metrics and recent leads as an HXL dashboard.</description>
+    <tools>
+        <apiDefinition>
+            <apiIdentifier>aa:apex-GetDemoLeadDashboard</apiIdentifier>
+            <apiSource>API_CATALOG</apiSource>
+            <operation>GetDemoLeadDashboard</operation>
+        </apiDefinition>
+        <uiResource>leadDashboard</uiResource>
+        <descriptionOverride>Show the fictional lead dashboard. Set includeRecentLeads to true to include the recent leads table.</descriptionOverride>
+        <destructive>false</destructive>
+        <idempotent>true</idempotent>
+        <openWorld>false</openWorld>
+        <readOnly>true</readOnly>
+        <returnDirect>false</returnDirect>
+        <toolName>get_lead_dashboard</toolName>
+        <toolTitle>Get Lead Dashboard</toolTitle>
+    </tools>
+    <resources>
+        <resourceName>leadDashboard</resourceName>
+        <resourceTitle>Lead Generation Dashboard</resourceTitle>
+        <resourceUri>ui://widget/lightningType/c__leadDashboardMcpResult</resourceUri>
+        <description>Displays fictional lead metrics and recent leads.</description>
+    </resources>
+</McpServerDefinition>
